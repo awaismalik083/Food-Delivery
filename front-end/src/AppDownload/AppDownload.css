@@ -1,0 +1,59 @@
+.app-download {
+    color: black;
+    margin: auto;
+
+
+    text-align: center;
+    font-weight: 300;
+}
+
+.text {
+    color: #000000;
+    font-size: larger;
+    font-weight: 800;
+    text-align: center;
+}
+
+.left {
+    margin-left: 54px;
+}
+
+.app-download-platforms {
+    margin-top: 30px;
+}
+
+img {
+
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.app-download {
+    font-size: 40px;
+}
+
+@media(max-width:1050px) {
+    .text {
+        font-size: smaller;
+    }
+
+    .left {
+        padding-right: 75px;
+        width: 300px;
+    }
+}
+
+@media(max-width:900px) {
+    .text {
+        font-size: smaller;
+    }
+
+    .left {
+        padding-right: 75px;
+        width: 300px;
+    }
+}

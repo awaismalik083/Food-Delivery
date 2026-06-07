@@ -1,0 +1,131 @@
+/* LoginPopup.css */
+*{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Login-Popup {
+  
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+  }
+  
+  .Login-Popup-container {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  .Login-Popup-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .Login-Popup-title h2 {
+    margin: 0;
+  }
+  
+  .Login-Popup-title img {
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+  }
+  
+  .login-popup-input input {
+    display: block;
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .login-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: tomato;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .login-button:hover {
+    background-color: tomato;
+  }
+  
+  .login-popup-condition {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .checkbox {
+    margin-right: 10px;
+  }
+
+  .login-popup-condition p {
+    margin: 0;
+
+  }
+  .p1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+  }
+  
+  .login-popup-condition span {
+    color: tomato;
+    cursor: pointer;
+  }
+  
+  .login-popup-condition span:hover {
+    text-decoration: underline;
+  }
+  
+  .login-popup-input p {
+    margin-top: 10px;
+  }
+  
+  .login-popup-input p span {
+    color: tomato;
+    cursor: pointer;
+  }
+  
+  .login-popup-input p span:hover {
+    text-decoration: underline;
+  }
+  
+.toggle-state {
+    color: tomato;
+    cursor: pointer;
+  }
+  
+  .toggle-state:hover {
+    text-decoration: underline;
+  }
+  
+p{
+    color: black;
+  }
+
+.Login-Popup-title h2 {
+    margin: 0;
+    color: black; /* Change header color to black */
+  }
+  .login-popup-input input{
+    color: black;
+  }

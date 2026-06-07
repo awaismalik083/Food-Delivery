@@ -1,0 +1,87 @@
+.place-order {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: #fafafa;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.place-order-left, .place-order-right {
+  width: 48%;
+}
+
+.title {
+  font-size: 1.75em;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.multi-fields {
+  display: flex;
+  gap: 15px;
+}
+
+.multi-fields input {
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #555;
+  outline: none;
+}
+
+.cart-total {
+  background-color: #fff;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cart-total h2 {
+  margin-bottom: 25px;
+  font-size: 1.75em;
+  color: #444;
+}
+
+.cart-total-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.cart-total-details p {
+  margin: 0;
+  font-size: 1em;
+  color: #666;
+}
+
+.payment-button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.25em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.payment-button:hover {
+  background-color: #218838;
+}
